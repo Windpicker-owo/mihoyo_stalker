@@ -1,0 +1,41 @@
+{
+    "name": "mihoyo_stalker",
+    "display_name": "米游社视奸",
+    "version": "2.0.0",
+    "description": "定时监控米游社（HoYoLab）原神/星穹铁道/绝区零体力数据，达到阈值时通过 QQ 发送提醒，支持 LLM 自然语言查询体力",
+    "author": "MoFox Community",
+    "license": "GPL-3.0",
+    "dependencies": {
+        "plugins": [],
+        "components": []
+    },
+    "categories": [
+        "tool"
+    ],
+    "tags": [
+        "mihoyo",
+        "hoyolab",
+        "genshin",
+        "starrail",
+        "zero"
+    ],
+    "include": [
+        {
+            "component_type": "service",
+            "component_name": "mihoyo_stalker",
+            "dependencies": []
+        },
+        {
+            "component_type": "command",
+            "component_name": "米游社",
+            "dependencies": []
+        },
+        {
+            "component_type": "tool",
+            "component_name": "query_stamina",
+            "dependencies": []
+        }
+    ],
+    "entry_point": "plugin.py",
+    "min_core_version": "1.0.0"
+}
